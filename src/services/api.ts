@@ -1,4 +1,4 @@
-const API_BASE_URL = 'http://localhost:3001/api';
+const API_BASE_URL = 'https://fintech-mvp-api-87ge.onrender.com/api';
 
 class ApiService {
   private token: string | null = null;
